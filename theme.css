@@ -1,0 +1,124 @@
+/* ===== Theme Identity: Black, Green, Gold ===== */
+:root {
+    --bg-black: #1a1a1a;
+    --bg-dark: #09090b;
+    --bg-card: #1a1a22;
+    --bg-surface: #141419;
+    --primary-green: #064e3b;
+    --green-dark: #043528;
+    --green-light: rgba(6, 78, 59, 0.3);
+    --accent-gold: #c5a85c;
+    --text-gold: #c5a85c;
+    --text-main: #f4f4f5;
+    --text-muted: #a1a1aa;
+    --border-color: #2a2a35;
+    --gold-hover: #b89840;
+}
+
+/* ===== Global Styles ===== */
+body {
+    background-color: var(--bg-dark) !important;
+    color: var(--text-main) !important;
+}
+
+/* ===== Gold text for headings & icons ===== */
+h1, h2, h3, h4, h5, h6,
+.logo, .logo-text,
+.sidebar .logo,
+.sidebar .menu-item i,
+.menu-item.active i,
+.fa-scale-balanced,
+.fa-gavel, .fa-users, .fa-wallet, .fa-gauge-high,
+.fa-gauge, .fa-chart-pie, .fa-folder-open, .fa-file-arrow-up,
+.fa-list-check, .fa-users-gear, .fa-comments, .fa-shield-halved,
+.fa-right-from-bracket,
+.stat-icon i,
+.panel-title h3,
+.card-stat .stat-icon i {
+    color: var(--accent-gold) !important;
+}
+
+/* ===== Sidebar gold elements ===== */
+.sidebar .menu-item:hover,
+.sidebar .menu-item.active,
+.sidebar .menu-link:hover,
+.sidebar .menu-link.active,
+.sidebar .dropdown-content a:hover,
+.sidebar .btn-security:hover,
+.sidebar .btn-logout-sidebar:hover {
+    background-color: var(--accent-gold) !important;
+    color: var(--primary-green) !important;
+}
+
+.sidebar .menu-item:hover i,
+.sidebar .menu-link:hover i,
+.sidebar .menu-link.active i,
+.sidebar .btn-security:hover i,
+.sidebar .btn-logout-sidebar:hover i {
+    color: var(--primary-green) !important;
+}
+
+.sidebar .category-label {
+    color: var(--accent-gold) !important;
+}
+
+.sidebar a[href*="logout"] {
+    color: var(--accent-gold) !important;
+}
+
+/* ===== Buttons & interactive elements ===== */
+.btn-submit,
+.btn-action-sm,
+.btn-gold {
+    background-color: var(--accent-gold) !important;
+    color: #000 !important;
+    border: none !important;
+}
+
+.btn-submit:hover,
+.btn-action-sm:hover,
+.btn-gold:hover {
+    background-color: var(--gold-hover) !important;
+    color: #000 !important;
+}
+
+/* ===== Links with gold ===== */
+a, .menu-item, .menu-link {
+    color: var(--text-muted) !important;
+}
+
+a:hover, .menu-item:hover, .menu-link:hover {
+    color: var(--accent-gold) !important;
+}
+
+/* ===== Gold borders ===== */
+.header,
+.data-box,
+.panel-card,
+.card-stat,
+.case-box {
+    border-right: 4px solid var(--accent-gold) !important;
+}
+
+/* ===== Active tab ===== */
+.content-tab.active,
+.tab-btn.active {
+    background-color: var(--accent-gold) !important;
+    color: #000 !important;
+    border-color: var(--accent-gold) !important;
+}
+
+.content-tab:hover,
+.tab-btn:hover {
+    border-color: var(--accent-gold) !important;
+    color: var(--accent-gold) !important;
+}
+
+/* ===== Featured card ===== */
+.card-stat.featured {
+    background-color: var(--primary-green) !important;
+}
+
+.card-stat.featured .stat-icon i {
+    color: #fff !important;
+}
